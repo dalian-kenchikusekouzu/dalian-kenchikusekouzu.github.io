@@ -111,6 +111,41 @@
   </section>
 
   <section id="works">
+    /* software */
+  .softs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:12px}
+  .soft{background:#fff;border:1px solid var(--line);border-radius:2px;padding:14px;text-align:center}
+  .soft .icon{height:40px;display:flex;align-items:center;justify-content:center;
+       font-size:22px;font-weight:700;color:var(--navy);letter-spacing:.02em}
+  .soft h4{margin:6px 0 3px;font-size:13px;color:var(--navy)}
+  .soft p{margin:0;font-size:11px;color:#666;line-height:1.5}
+  @media(max-width:720px){.softs{grid-template-columns:repeat(2,1fr)}}
+    <section id="soft">
+    <h2>使用ソフト</h2>
+    <p class="lead">ご支給いただくデータ形式に合わせて、各種CADソフトでの作図・納品に対応しています。</p>
+    <div class="softs">
+      <div class="soft">
+        <div class="icon">R</div>
+        <h4>Revit</h4>
+        <p>BIMモデリング<br>図面出力まで対応</p>
+      </div>
+      <div class="soft">
+        <div class="icon">A</div>
+        <h4>AutoCAD</h4>
+        <p>DWG形式での<br>作図・納品</p>
+      </div>
+      <div class="soft">
+        <div class="icon">GJ</div>
+        <h4>Gloobe</h4>
+        <p>構造図面・<br>作図データ対応</p>
+      </div>
+      <div class="soft">
+        <div class="icon">JT</div>
+        <h4>Jw_cad</h4>
+        <p>国内標準形式の<br>読込・出力</p>
+      </div>
+    </div>
+    <p class="note">※その他、ご指定のCAD形式やPDF・図面スキャンデータからのトレースにも対応いたします。お気軽にご相談ください。</p>
+  </section>
     <h2>過去作品一例</h2>
     <p class="note">掲載サンプルはタイトル欄などを一部マスキングしています。公開前に、図面内の顧客名・案件名・住所・個人名等が残っていないこと、および公開許可があることをご確認ください。</p>
     <div class="grid">
@@ -181,3 +216,4 @@
 
 </body>
 </html>
+<a href="#soft">使用ソフト</a>
