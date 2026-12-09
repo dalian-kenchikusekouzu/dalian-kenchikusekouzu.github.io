@@ -2,122 +2,84 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>大連CADチーム</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIM制作実績｜大連CADチーム</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:"Inter","Helvetica Neue",sans-serif;color:#111;background:#fff;line-height:1.65}
-html{scroll-behavior:smooth}
-section[id]{scroll-margin-top:68px}
-
-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}
-.nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 28px}
-.logo{font-weight:800;font-size:18px;letter-spacing:-.02em;color:#059669}
-.nav-links{display:flex;gap:20px}
-.nav-links a{color:#555;text-decoration:none;font-size:14px;font-weight:500}
-.nav-links a:hover{color:#059669}
-.btn{background:#059669;color:#fff!important;padding:10px 22px;border-radius:6px;font-size:13px;font-weight:600;text-decoration:none}
-.btn:hover{background:#047857}
-
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-
-.hero{padding:90px 0 70px}
-.hero h1{font-size:42px;line-height:1.15;margin:0 0 16px;font-weight:800}
-.hero p{color:#666;max-width:560px;margin:0 0 28px;font-size:17px}
-.hero .tag{display:inline-block;background:#ecfdf5;color:#059669;font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;margin-bottom:16px}
-
-.section{padding:64px 0;border-bottom:1px solid #f0f0f0}
-h2{font-size:24px;margin:0 0 28px;font-weight:700}
-.sub{color:#888;font-size:14px;margin:-16px 0 24px}
-
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
-.card{background:#fafafa;border-radius:12px;padding:28px;border:1px solid #eee}
-.card h3{margin:0 0 10px;font-size:17px;font-weight:600}
-.card p{margin:0;color:#666;font-size:14px}
-
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:14px 18px;border-bottom:1px solid #eee;text-align:left}
-th{background:#f9f9f9;font-weight:600}
-
-.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
-.steps li{background:#fafafa;border-radius:10px;padding:24px;border:1px solid #eee;counter-increment:s}
-.steps li::before{content:"Step " counter(s);display:block;font-size:11px;font-weight:700;color:#059669;letter-spacing:.06em;margin-bottom:6px}
-
-footer{padding:40px 0;text-align:center;color:#aaa;font-size:13px}
-
-@media(max-width:720px){
-  .hero h1{font-size:30px}
-  .nav-links{display:none}
-  .grid,.steps{grid-template-columns:1fr}
-}
+  :root{
+    --navy:#1b3b6f;      /* 华晋式深蓝 */
+    --line:#c9d2e0;
+    --bg:#f4f6fa;
+    --text:#222;
+    --muted:#666;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP","PingFang SC",sans-serif;
+       color:var(--text);background:var(--bg);font-size:14px;line-height:1.7}
+  /* 顶部 */
+  header{background:#fff;border-bottom:3px solid var(--navy)}
+  .hd-inner{max-width:1000px;margin:0 auto;padding:18px 24px;display:flex;
+            align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  .logo{font-size:20px;font-weight:700;color:var(--navy);letter-spacing:.05em}
+  .logo small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.1em}
+  nav a{color:#333;text-decoration:none;margin-left:18px;font-size:13px}
+  nav a:hover{color:var(--navy);text-decoration:underline}
+  /* 主体 */
+  main{max-width:1000px;margin:0 auto;padding:24px}
+  .crumb{font-size:12px;color:var(--muted);padding:8px 0 16px;border-bottom:1px solid var(--line);margin-bottom:24px}
+  .crumb a{color:var(--navy);text-decoration:none}
+  h1{font-size:20px;color:var(--navy);margin:0 0 6px;padding-left:10px;border-left:5px solid var(--navy)}
+  .lead{color:#444;margin:0 0 28px;padding-left:10px}
+  h2.sec{font-size:15px;color:var(--navy);border-bottom:1px solid var(--line);
+         padding-bottom:6px;margin:32px 0 16px}
+  /* 作品九宫格 */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+  .card .thumb{aspect-ratio:4/3;background:#dfe5ee url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="%23aab6c8"><rect x="6" y="6" width="48" height="36" fill="none" stroke="%23aab6c8" stroke-width="2"/><path d="M6 30l14-10 12 8 22-16" fill="none" stroke="%23aab6c8" stroke-width="2"/></svg>') center/60px no-repeat}
+  .card img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+  .card p{margin:0;padding:8px 10px;font-size:12px;color:#444;border-top:1px solid var(--line)}
+  /* 页脚 */
+  footer{background:#fff;border-top:1px solid var(--line);margin-top:40px}
+  .ft-inner{max-width:1000px;margin:0 auto;padding:18px 24px;text-align:center;
+            font-size:12px;color:var(--muted)}
+  @media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+
 <header>
-  <div class="nav">
-    <div class="logo">大連CAD</div>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#service">Service</a>
-      <a href="#price">Price</a>
-      <a href="#flow">Flow</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a class="btn" href="#contact">Get Quote</a>
+  <div class="hd-inner">
+    <div class="logo">大連CADチーム<small>DALIAN CAD TEAM</small></div>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="#">会社概要</a>
+      <a href="#">業務内容</a>
+      <a href="jp_project_bim.html">業務実績</a>
+      <a href="#">お問い合わせ</a>
+    </nav>
   </div>
 </header>
 
-<div class="hero wrap">
-  <div class="tag">CHINA · DALIAN</div>
-  <h1>Building Construction<br>Drawings by Dalian CAD Team</h1>
-  <p>Specializing in RC structural and architectural shop drawings. We support drafting, revision, and CAD conversion for Japanese clients.</p>
-  <a class="btn" href="#contact">Request a Quote</a>
-</div>
+<main>
+  <div class="crumb"><a href="index.html">ホーム</a> &gt; <a href="#">業務実績</a> &gt; BIM制作実績</div>
 
-<section id="about" class="section wrap">
-  <h2>Team Overview</h2>
+  <h1>BIM制作実績</h1>
+  <p class="lead">モデリングから図面出力までBIMの制作が可能です。使用ソフトはRevitでございます。</p>
+
+  <h2 class="sec">過去作品一例</h2>
   <div class="grid">
-    <div class="card"><h3>10 Members</h3><p>9 drafters + 1 checker, all with 10+ years of CAD experience.</p></div>
-    <div class="card"><h3>Quality First</h3><p>Pre-drawing review and internal checking minimize rework.</p></div>
-    <div class="card"><h3>Japanese Support</h3><p>Email communication in Japanese. NDA available on request.</p></div>
+    <div class="card"><div class="thumb"></div><p>RC造 共同住宅 / Revitモデル</p></div>
+    <div class="card"><div class="thumb"></div><p>事務所ビル 躯体図</p></div>
+    <div class="card"><div class="thumb"></div><p>工場棟 3D納品</p></div>
+    <div class="card"><div class="thumb"></div><p>学校施設 平面詳細</p></div>
+    <div class="card"><div class="thumb"></div><p>店舗 内装BIM</p></div>
+    <div class="card"><div class="thumb"></div><p>その他 実績多数</p></div>
   </div>
-</section>
+</main>
 
-<section id="service" class="section wrap">
-  <h2>Services</h2>
-  <div class="grid">
-    <div class="card"><h3>RC Structural Drawings</h3><p>Foundation, floor, reflected ceiling, stair, rebar schedules.</p></div>
-    <div class="card"><h3>Architectural Drawings</h3><p>Plan details, elevations, ceiling plans, tile layouts.</p></div>
-    <div class="card"><h3>CAD Conversion & Revisions</h3><p>PDF/image to CAD, as-built drawings, revisions.</p></div>
-  </div>
-</section>
+<footer>
+  <div class="ft-inner">Copyright © 2026 大連CADチーム. All Rights Reserved.</div>
+</footer>
 
-<section id="price" class="section wrap">
-  <h2>Pricing (JPY)</h2>
-  <table>
-    <tr><th>New Shop Drawings</th><th>1–50 sheets/month</th><th>¥9,500/sheet</th></tr>
-    <tr><th></th><th>51+ sheets/month</th><th>¥9,000/sheet</th></tr>
-    <tr><th>CAD Trace</th><th>1–49 sheets/month</th><th>¥7,000/sheet</th></tr>
-    <tr><th></th><th>50+ sheets/month</th><th>¥6,500/sheet</th></tr>
-    <tr><th>Revisions / As-built</th><th colspan="2">¥1,500/hour</th></tr>
-  </table>
-</section>
-
-<section id="flow" class="section wrap">
-  <h2>How It Works</h2>
-  <ol class="steps">
-    <li>Share your materials and requirements</li>
-    <li>We confirm scope and provide a quote</li>
-    <li>Drafting + internal quality check</li>
-    <li>Delivery and revision support</li>
-  </ol>
-</section>
-
-<section id="contact" class="section wrap">
-  <h2>Contact Us</h2>
-  <div class="card">
-    <p><strong>Contact:</strong> ***</p>
-    <p><strong>Email:</strong>李仕輝</p>
-    <a class="btn" href="mailto:">Send Email</a>
-  </div>
-</section>
+</body>
+</html>
