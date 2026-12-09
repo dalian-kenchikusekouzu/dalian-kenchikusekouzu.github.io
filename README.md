@@ -1,2 +1,1 @@
 # kenchikusekouzu.github.io    
-  
