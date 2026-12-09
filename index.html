@@ -3,82 +3,180 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIM制作実績｜大連CADチーム</title>
+<title>建築施工図の作成なら大連CADチーム｜RC造施工図・建築CAD</title>
+<meta name="description" content="中国・大連を拠点に、RC造を中心とした建築施工図の作成、図面修正、CADトレースをサポート。施工図作成21年の経験者を中心とした10名体制。">
 <style>
   :root{
-    --navy:#1b3b6f;      /* 华晋式深蓝 */
-    --line:#c9d2e0;
-    --bg:#f4f6fa;
-    --text:#222;
-    --muted:#666;
+    --navy:#1b3b6f; --navy2:#2f5c9e; --line:#c9d2e0;
+    --bg:#f4f6fa; --card:#fff; --text:#222; --muted:#6b7280;
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP","PingFang SC",sans-serif;
-       color:var(--text);background:var(--bg);font-size:14px;line-height:1.7}
-  /* 顶部 */
-  header{background:#fff;border-bottom:3px solid var(--navy)}
-  .hd-inner{max-width:1000px;margin:0 auto;padding:18px 24px;display:flex;
-            align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  .logo{font-size:20px;font-weight:700;color:var(--navy);letter-spacing:.05em}
-  .logo small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.1em}
-  nav a{color:#333;text-decoration:none;margin-left:18px;font-size:13px}
+  body{margin:0;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP","PingFang SC","Microsoft YaHei",sans-serif;
+       color:var(--text);background:var(--bg);font-size:14px;line-height:1.75}
+  a{color:var(--navy)}
+  /* header */
+  header{background:#fff;border-bottom:3px solid var(--navy);position:sticky;top:0;z-index:50}
+  .hd{max-width:1000px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .logo{font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.04em;line-height:1.2}
+  .logo small{display:block;font-size:10px;color:var(--muted);font-weight:400;letter-spacing:.18em}
+  nav a{color:#333;text-decoration:none;margin-left:16px;font-size:13px}
   nav a:hover{color:var(--navy);text-decoration:underline}
-  /* 主体 */
-  main{max-width:1000px;margin:0 auto;padding:24px}
-  .crumb{font-size:12px;color:var(--muted);padding:8px 0 16px;border-bottom:1px solid var(--line);margin-bottom:24px}
-  .crumb a{color:var(--navy);text-decoration:none}
-  h1{font-size:20px;color:var(--navy);margin:0 0 6px;padding-left:10px;border-left:5px solid var(--navy)}
-  .lead{color:#444;margin:0 0 28px;padding-left:10px}
-  h2.sec{font-size:15px;color:var(--navy);border-bottom:1px solid var(--line);
-         padding-bottom:6px;margin:32px 0 16px}
-  /* 作品九宫格 */
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:2px;overflow:hidden}
-  .card .thumb{aspect-ratio:4/3;background:#dfe5ee url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="%23aab6c8"><rect x="6" y="6" width="48" height="36" fill="none" stroke="%23aab6c8" stroke-width="2"/><path d="M6 30l14-10 12 8 22-16" fill="none" stroke="%23aab6c8" stroke-width="2"/></svg>') center/60px no-repeat}
-  .card img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
-  .card p{margin:0;padding:8px 10px;font-size:12px;color:#444;border-top:1px solid var(--line)}
-  /* 页脚 */
-  footer{background:#fff;border-top:1px solid var(--line);margin-top:40px}
-  .ft-inner{max-width:1000px;margin:0 auto;padding:18px 24px;text-align:center;
-            font-size:12px;color:var(--muted)}
-  @media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:480px){.grid{grid-template-columns:1fr}}
+  /* hero */
+  .hero{background:linear-gradient(135deg,#1b3b6f,#2f5c9e);color:#fff}
+  .hero-in{max-width:1000px;margin:0 auto;padding:44px 24px}
+  .hero h1{margin:0 0 10px;font-size:24px;line-height:1.5}
+  .hero p{margin:0;font-size:14px;opacity:.92;max-width:760px}
+  /* layout */
+  main{max-width:1000px;margin:0 auto;padding:8px 24px 40px}
+  section{padding:28px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  h2{font-size:18px;color:var(--navy);margin:0 0 14px;padding-left:10px;border-left:5px solid var(--navy)}
+  h3{font-size:14px;color:var(--navy);margin:18px 0 6px}
+  p{margin:0 0 10px}
+  .lead{color:#444}
+  ul{margin:6px 0 0;padding-left:20px}
+  li{margin:4px 0}
+  .note{font-size:12px;color:var(--muted)}
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:14px}
+  .card .thumb{height:96px;margin:-14px -14px 10px;border-radius:2px 2px 0 0;
+       background:#dfe5ee url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" fill="%23aab6c8"><rect x="6" y="8" width="44" height="32" fill="none" stroke="%23aab6c8" stroke-width="2"/><path d="M6 28l12-8 10 6 22-14" fill="none" stroke="%23aab6c8" stroke-width="2"/></svg>') center/52px no-repeat}
+  .card img{width:100%;height:96px;object-fit:cover;display:block;margin:-14px -14px 10px}
+  .card h4{margin:0 0 4px;font-size:13px;color:var(--navy)}
+  .card p{margin:0;font-size:12px;color:#555}
+  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .cards3 .card{padding:14px}
+  /* table */
+  table{width:100%;border-collapse:collapse;background:#fff;margin-top:10px;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+  th{background:#eef2f8;color:var(--navy);white-space:nowrap}
+  /* steps */
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0 0}
+  ol.steps li{position:relative;padding:8px 0 8px 34px;border-bottom:1px dashed var(--line)}
+  ol.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:8px;
+       width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;
+       background:var(--navy);color:#fff;font-size:12px}
+  /* form */
+  form{background:#fff;border:1px solid var(--line);padding:16px;border-radius:2px}
+  form label{display:block;font-size:13px;margin:10px 0 4px}
+  form input,form textarea{width:100%;padding:9px;border:1px solid var(--line);border-radius:4px;font-size:14px;font-family:inherit}
+  .btn{display:inline-block;margin-top:14px;padding:9px 20px;background:var(--navy);color:#fff;
+       border:none;border-radius:4px;font-size:14px;cursor:pointer}
+  .btn:hover{background:var(--navy2)}
+  /* footer */
+  footer{background:#fff;border-top:1px solid var(--line)}
+  .ft{max-width:1000px;margin:0 auto;padding:18px 24px;text-align:center;font-size:12px;color:var(--muted)}
+  @media(max-width:720px){.grid,.cards3{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.grid,.cards3{grid-template-columns:1fr}nav{width:100%}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="hd-inner">
-    <div class="logo">大連CADチーム<small>DALIAN CAD TEAM</small></div>
+  <div class="hd">
+    <div class="logo">大連CADチーム<small>DALIAN CAD TEAM · CHINA</small></div>
     <nav>
-      <a href="index.html">ホーム</a>
-      <a href="#">会社概要</a>
-      <a href="#">業務内容</a>
-      <a href="jp_project_bim.html">業務実績</a>
-      <a href="#">お問い合わせ</a>
+      <a href="#top">ホーム</a>
+      <a href="#service">業務内容</a>
+      <a href="#works">実績</a>
+      <a href="#price">料金</a>
+      <a href="#contact">お問い合わせ</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <div class="crumb"><a href="index.html">ホーム</a> &gt; <a href="#">業務実績</a> &gt; BIM制作実績</div>
-
-  <h1>BIM制作実績</h1>
-  <p class="lead">モデリングから図面出力までBIMの制作が可能です。使用ソフトはRevitでございます。</p>
-
-  <h2 class="sec">過去作品一例</h2>
-  <div class="grid">
-    <div class="card"><div class="thumb"></div><p>RC造 共同住宅 / Revitモデル</p></div>
-    <div class="card"><div class="thumb"></div><p>事務所ビル 躯体図</p></div>
-    <div class="card"><div class="thumb"></div><p>工場棟 3D納品</p></div>
-    <div class="card"><div class="thumb"></div><p>学校施設 平面詳細</p></div>
-    <div class="card"><div class="thumb"></div><p>店舗 内装BIM</p></div>
-    <div class="card"><div class="thumb"></div><p>その他 実績多数</p></div>
+<div class="hero" id="top">
+  <div class="hero-in">
+    <h1>経験者による作図と社内チェックで、施工図作成をサポートします</h1>
+    <p>中国・大連を拠点に、建築施工図の作成、図面修正、CADトレースをサポートしています。施工図作成21年の経験者を中心とした10名体制で、作図前の内容確認から作図後の社内チェックまで一貫して対応します。</p>
   </div>
+</div>
+
+<main>
+
+  <section id="service">
+    <h2>RC造施工図を中心とした建築CAD業務</h2>
+    <p class="lead">大連CADチームでは、RC造を中心とした建築施工図の作成、図面修正、CADトレースなどの業務を行っています。ホテル・空港・工場・集合住宅などの建築物に関する施工図作成に対応します。</p>
+    <p>作図開始前に図面内容やご指示を確認し、不明点がある場合は事前に確認事項を整理して、手戻りの低減に努めています。</p>
+    <h3>ご依頼内容や支給資料に応じて、各種施工図の作成に対応します</h3>
+    <div class="cards3">
+      <div class="card"><h4>基礎伏図</h4><p>基礎・柱位置、通り芯、寸法などを整理した図面</p></div>
+      <div class="card"><h4>床伏図</h4><p>床・梁などの配置や寸法を示す図面</p></div>
+      <div class="card"><h4>躯体図</h4><p>躯体形状や梁・スラブなどを確認する図面</p></div>
+      <div class="card"><h4>平面詳細図</h4><p>室内の納まりや仕上げ、寸法などを示す図面</p></div>
+      <div class="card"><h4>階段詳細図</h4><p>階段の躯体形状や寸法を示す図面</p></div>
+      <div class="card"><h4>その他</h4><p>図面修正・CADトレースなどもご相談ください</p></div>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2>過去作品一例</h2>
+    <p class="note">掲載サンプルはタイトル欄などを一部マスキングしています。公開前に、図面内の顧客名・案件名・住所・個人名等が残っていないこと、および公開許可があることをご確認ください。</p>
+    <div class="grid">
+      <div class="card"><div class="thumb"></div><p>RC造 共同住宅 / 躯体図</p></div>
+      <div class="card"><div class="thumb"></div><p>ホテル / 平面詳細図</p></div>
+      <div class="card"><div class="thumb"></div><p>工場棟 / 床伏図</p></div>
+      <div class="card"><div class="thumb"></div><p>空港施設 / 基礎伏図</p></div>
+      <div class="card"><div class="thumb"></div><p>集合住宅 / 階段詳細図</p></div>
+      <div class="card"><div class="thumb"></div><p>その他 実績多数</p></div>
+    </div>
+  </section>
+
+  <section id="price">
+    <h2>ご依頼数量や図面内容に応じた料金をご案内いたします</h2>
+    <table>
+      <thead><tr><th>図面種別</th><th>料金目安</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td>躯体施工図</td><td>¥9,500／枚〜</td><td>A1・A2・A3共通料金</td></tr>
+        <tr><td>意匠施工図</td><td>¥9,500／枚〜</td><td>A1・A2・A3共通料金</td></tr>
+        <tr><td>CADトレース</td><td>別途お見積り</td><td>作業内容・修正範囲を確認のうえ</td></tr>
+        <tr><td>特殊・大型・複雑図面</td><td>別途お見積り</td><td>内容に応じてご案内</td></tr>
+      </tbody>
+    </table>
+    <p class="note">特殊図面・大型図面・複雑な図面については、別途お見積りいたします。作業内容・修正範囲を確認したうえで、お見積りいたします。</p>
+  </section>
+
+  <section id="flow">
+    <h2>作図前の確認から納品まで、順を追って対応します</h2>
+    <ol class="steps">
+      <li>PDF・DWG等の資料、図面範囲、納期などを確認します。</li>
+      <li>不明点や作図条件を確認し、お見積りをご提示いたします。</li>
+      <li>作図後、社内で図面を確認し、品質管理を行います。</li>
+      <li>ご指定の形式で納品し、チェックバックに対応します。</li>
+    </ol>
+  </section>
+
+  <section id="quality">
+    <h2>作図前の確認と作図後の社内チェックを重視しています</h2>
+    <ul>
+      <li>図面内容や指示事項を確認し、不明点がある場合は作図前に確認します。</li>
+      <li>作図担当者とは別にチェック担当者を置き、図面内容の確認とミスの防止に努めます。</li>
+      <li>チェックバックの内容を確認し、ご指示に沿って修正対応を行います。</li>
+      <li>日本語でのメールによるご連絡・確認に対応しています。図面データやご提供資料を適切に取り扱います。秘密保持契約(NDA)についてもご相談いただけます。</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>図面の種類、枚数、希望納期などをお知らせください</h2>
+    <form action="https://formspree.io/f/ここにID" method="POST">
+      <label>会社名・お名前</label>
+      <input type="text" name="name" required>
+      <label>メールアドレス</label>
+      <input type="email" name="_replyto" required>
+      <label>件名</label>
+      <input type="text" name="subject">
+      <label>図面の種類・枚数・ご希望納期など</label>
+      <textarea name="message" rows="5" required></textarea>
+      <button type="submit" class="btn">送信する</button>
+    </form>
+    <p class="note" style="margin-top:8px">※メールでのお問い合わせ：<a href="mailto:wangqihua5212@outlook.com">wangqihua5212@outlook.com</a></p>
+  </section>
+
 </main>
 
 <footer>
-  <div class="ft-inner">Copyright © 2026 大連CADチーム. All Rights Reserved.</div>
+  <div class="ft">Copyright © 2026 大連CADチーム. All Rights Reserved.</div>
 </footer>
 
 </body>
