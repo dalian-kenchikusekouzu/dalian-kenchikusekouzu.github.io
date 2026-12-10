@@ -99,15 +99,25 @@
             color: #1b6a98;
         }
 
-        .hero {
-            min-height: 590px;
-            display: flex;
-            align-items: center;
-            background:
-                linear-gradient(90deg, rgba(13,34,51,.88), rgba(13,34,51,.62)),
-                url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=80")
-                center / cover no-repeat;
-        }
+        .hero{
+  position:relative;
+  background-color:#f2b705;
+  background-image:url("cover-yellow.jpg");
+  background-size:cover;
+  background-position:center;
+  color:#111;
+  overflow:hidden;
+}
+/* 图片是深色时，用这层把照片压成黄调 */
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:rgba(242,183,5,.82);
+  mix-blend-mode:multiply;
+}
+.hero-in{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:56px 24px 48px}
+.hero h1{color:#111;font-size:40px;line-height:1.35;margin:0 0 14px}
+.hero p{color:#222;font-size:26px;line-height:1.7;margin:0;max-width:900px}
+.hero .btn{background:#111;color:#f2b705;border:none;padding:12px 24px;font-size:14px}
 
         .hero-inner {
             width: min(var(--max-width), calc(100% - 40px));
