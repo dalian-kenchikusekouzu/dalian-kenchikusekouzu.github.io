@@ -1,30 +1,20 @@
-　<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>大連精工図面スタジオ | RC造施工図・設備図・BIMモデリング</title>
 <style>
-/* ============ 配色（改这里全站换肤） ============ */
-:root{
-  --deep:#0f2e28;
-  --main:#1f6f5c;
-  --light:#e8f3ee;
-  --accent:#d4a04a;
-  --paper:#fbfaf6;
-  --card:#ffffff;
-  --text:#3d4a47;
-  --muted:#7d8a86;
-  --line:#e2e0d6;
-}
-
 *{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --deep:#0f2e28;--main:#1f6f5c;--light:#e8f3ee;--accent:#d4a04a;
+  --paper:#fbfaf6;--card:#ffffff;--text:#3d4a47;--muted:#7d8a86;--line:#e2e0d6;
+}
 html{scroll-behavior:smooth;}
 body{
   font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
   line-height:1.9;color:var(--text);background-color:var(--paper);
 }
-/* 锚点跳转时不被固定导航挡住 */
 #about,#service,#works,#price,#column,#faq,#contact{scroll-margin-top:78px;}
 
 /* ===== 滚动进度条 ===== */
@@ -72,11 +62,10 @@ body{
 }
 .hero-badge{color:#cfe8dd;font-size:13px;}
 
-/* ★ 关键修复：首屏内容限宽居中，与下方区块左右对齐 */
-.hero-title,
-.hero-text,
-.hero-btns,
-.hero-badges{max-width:1120px;margin-left:auto;margin-right:auto;}
+/* ★ 首屏内容与下方区块左右对齐（关键修复） */
+.hero-title,.hero-text,.hero-btns,.hero-badges{
+  max-width:1120px;margin-left:auto;margin-right:auto;
+}
 
 /* ===== 数字条 ===== */
 .numbar{
@@ -113,11 +102,13 @@ body{
 .c6316,.c7060{margin-top:22px;}
 
 /* ===== 视频区 ===== */
-.video-box{background:var(--deep);border-radius:5px;padding:44px;text-align:center;}
+.video-box{
+  background:var(--deep);border-radius:5px;padding:44px;text-align:center;
+}
 .video-title{color:#fff;font-size:20px;font-weight:bold;margin-bottom:10px;}
 .video-desc{color:#a8c4ba;font-size:13px;margin-bottom:26px;}
 .video-frame{
-  background:#000;color:#666;padding:80px 20px;border-radius:4px;font-size:13px;
+  background:#000;color:#666677;padding:80px 20px;border-radius:4px;font-size:13px;
 }
 
 /* ===== 图面样本 ===== */
@@ -464,130 +455,4 @@ body{
 </div>
 
 <!-- ===== 07 料金 ===== -->
-<div id="price" class="section">
-  <div class="sec-head">
-    <div class="sec-num">07 / PRICE</div>
-    <div class="sec-title">料金の目安</div>
-    <div class="sec-lead">図面の難易度により変動します。詳細はお見積りにてご案内します</div>
-  </div>
-  <table class="ptable">
-    <tr><th>業務内容</th><th>料金目安（税別）</th><th>備考</th></tr>
-    <tr><td>RC造躯体施工図作成</td><td class="price">12,500円／枚〜</td><td>A1・A2・A3共通</td></tr>
-    <tr><td>意匠仕上施工図作成</td><td class="price">11,500円／枚〜</td><td>詳細図・展開図含む</td></tr>
-    <tr><td>CADトレース（PDF→CAD）</td><td class="price">9,500円／枚〜</td><td>50枚以上は8,500円</td></tr>
-    <tr><td>竣工図作成・図面修正</td><td class="price">1,900円／時間〜</td><td>範囲確認後お見積り</td></tr>
-    <tr><td>BIM・Revitモデリング</td><td class="price">3,600〜3,900円／時間</td><td>LOD・規模により変動</td></tr>
-  </table>
-  <div class="pnote">
-    ※上記は料金の目安です。特殊図面・大規模案件・作業量の多い案件は別途お見積りいたします。<br>
-    ※税金の取扱いについては、お見積り時にご案内いたします。<br>
-    ※お支払いはSWIFTによる海外銀行送金（日本円）に対応しております。
-  </div>
-</div>
-
-<!-- ===== 08 協業 ===== -->
-<div class="section-wide">
-  <div class="section-inner">
-    <div class="sec-head">
-      <div class="sec-num">08 / SUPPORT</div>
-      <div class="sec-title">スムーズな協業のために</div>
-      <div class="sec-lead">日本のお客様との業務委託を、メールベースで円滑に進めます</div>
-    </div>
-    <div class="cards">
-      <div class="card-plain"><div class="card-title">✉ コミュニケーション</div><div class="card-text">時差のないメールベースでのやり取りを徹底しています（電話・オンライン会議は行っておりません）。原則として当日中にご返信いたします。</div></div>
-      <div class="card-plain"><div class="card-title">¥ お支払い</div><div class="card-text">SWIFTによる海外銀行送金（日本円）に対応可能です。請求書の発行や、節目ごとの分割精算にも対応いたします。</div></div>
-      <div class="card-plain"><div class="card-title">✓ テスト作図</div><div class="card-text">実力をご確認いただくため、初回のテスト作図（無料）を承ります。図面の種類・範囲をご指定ください。</div></div>
-      <div class="card-plain"><div class="card-title">🔒 秘密保持</div><div class="card-text">NDAの締結に対応しております。ご指定の書式がある場合はそちらに準じ、弊社書式での締結も可能です。</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 09 FAQ ===== -->
-<div id="faq" class="section">
-  <div class="sec-head">
-    <div class="sec-num">09 / FAQ</div>
-    <div class="sec-title">よくあるご質問</div>
-    <div class="sec-lead">お問合せの多い内容をまとめました</div>
-  </div>
-  <div class="faq"><div class="faq-q">Q. RC造の躯体施工図だけを外注することは可能ですか？</div><div class="faq-a">A. はい、可能です。躯体図のみのご依頼も多く承っております。意匠図やCADトレース図とセットでのご依頼も対応いたします。</div></div>
-  <div class="faq"><div class="faq-q">Q. 日本語でのやり取りは問題ありませんか？</div><div class="faq-a">A. はい、日本語でのメールによるご連絡・確認に完全対応しております。時差がないため、当日中の返信を心がけております。</div></div>
-  <div class="faq"><div class="faq-q">Q. 初回のテスト作図は本当に無料ですか？</div><div class="faq-a">A. はい、無料で承っております。A3サイズ1枚程度の範囲で、弊社の作図品質をご確認いただけます。</div></div>
-  <div class="faq"><div class="faq-q">Q. PDFや画像からのCADトレースも依頼できますか？</div><div class="faq-a">A. はい、対応しております。料金は7,500円／枚〜（50枚以上は7,000円／枚）です。解像度・縮尺・レイヤー指定にも対応します。</div></div>
-  <div class="faq"><div class="faq-q">Q. BIM（Revit）のモデリングは可能ですか？</div><div class="faq-a">A. はい、可能です。意匠図・構造施工図を基にした3次元モデリング、干渉チェック、納まり検討に対応しています。</div></div>
-  <div class="faq"><div class="faq-q">Q. 秘密保持契約（NDA）の締結は可能ですか？</div><div class="faq-a">A. はい、可能です。ご指定の書式がある場合はそちらに準じます。弊社書式での締結も対応いたします。</div></div>
-  <div class="faq"><div class="faq-q">Q. 急ぎの案件にも対応できますか？</div><div class="faq-a">A. 内容とボリュームによりますが、可能な限り対応いたします。まずはご相談ください。</div></div>
-</div>
-
-<!-- ===== 10 コラム ===== -->
-<div class="section-wide">
-  <div class="section-inner">
-    <div class="sec-head">
-      <div class="sec-num">10 / COLUMN</div>
-      <div class="sec-title">コラム</div>
-      <div class="sec-lead">外注前に役立つ情報をまとめています</div>
-    </div>
-    <div class="col-grid">
-      <div class="col-item"><div class="col-cat">外注のポイント</div><div class="col-title">施工図外注で失敗しないための確認ポイント</div><div class="col-text">よくあるトラブルと、着手前に押さえておくべき確認事項を整理しました。</div></div>
-      <div class="col-item"><div class="col-cat">料金・見積り</div><div class="col-title">建築施工図の外注料金はいくら？</div><div class="col-text">枚数単価と時間単価の考え方、数量割引の目安について解説します。</div></div>
-      <div class="col-item"><div class="col-cat">納期・進行</div><div class="col-title">RC造施工図の作成期間はどれくらい？</div><div class="col-text">期間を左右する要素と、手戻りを減らす進め方をご紹介します。</div></div>
-      <div class="col-item"><div class="col-cat">CADトレース</div><div class="col-title">PDF→CADの料金と発注の注意点</div><div class="col-text">解像度・縮尺・レイヤーなど、トレース精度を左右する確認点をまとめました。</div></div>
-      <div class="col-item"><div class="col-cat">BIM</div><div class="col-title">BIM（Revit）モデリングの外注ガイド</div><div class="col-text">干渉チェック・納まり検討の進め方と、LODごとの料金目安を解説します。</div></div>
-      <div class="col-item"><div class="col-cat">点群モデル</div><div class="col-title">点群データからのRevitモデリング手順</div><div class="col-text">ReCapで取り込んだ点群を基に、既存建物の3Dモデルを作成する流れを解説します。</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 11 お問合せ ===== -->
-<div id="contact" class="contact">
-  <div class="contact-title">お問い合わせ</div>
-  <div class="contact-text">
-    建築施工図・CADトレース図・BIMモデリングに関するご相談をお待ちしております。<br>
-    初回のテスト作図は無料で承っております。
-  </div>
-  <a href="mailto:info@example.com" class="contact-btn">メールで相談する</a>
-  <div class="contact-info">
-    チーム：大連精工図面スタジオ<br>
-    担当：王（オウ）／拠点：中国・大連<br>
-    対応業務：建築施工図／BIMモデリング／図面修正・CADトレース
-  </div>
-</div>
-
-<!-- ===== 页脚 ===== -->
-<div class="footer">
-  <div class="foot-inner">
-    <div class="foot-col">
-      <div class="foot-h">大連精工図面スタジオ</div>
-      <a href="#about" class="foot-a">会社概要</a>
-      <a href="#service" class="foot-a">対応業務</a>
-    </div>
-    <div class="foot-col">
-      <div class="foot-h">サービス</div>
-      <a href="#price" class="foot-a">料金の目安</a>
-      <a href="#faq" class="foot-a">よくあるご質問</a>
-      <a href="#column" class="foot-a">コラム</a>
-    </div>
-    <div class="foot-col">
-      <div class="foot-h">お問合せ</div>
-      <a href="mailto:info@example.com" class="foot-a">メールで相談する</a>
-      <a href="#contact" class="foot-a">連絡先を見る</a>
-    </div>
-  </div>
-  <div class="foot-copy">© 2026 大連精工図面スタジオ All Rights Reserved. / DALIAN SEIKO CAD STUDIO · CHINA</div>
-</div>
-
-<!-- ===== 返回顶部 & 侧边咨询 ===== -->
-<a href="#" class="top-btn">↑</a>
-<a href="#contact" class="side-bar">お問合せ</a>
-
-<script>
-/* 滚动进度条 */
-var pbar=document.getElementById('pbar');
-window.addEventListener('scroll',function(){
-  var h=document.documentElement.scrollHeight-window.innerHeight;
-  var s=window.scrollY;
-  pbar.style.width=(h>0?(s/h*100):0)+'%';
-});
-</script>
-
-</body>
-</html>
+<div id="price" class
